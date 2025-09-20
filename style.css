@@ -1,0 +1,67 @@
+body{
+     color: black;
+}
+
+nav{
+     font-family: "Poppins", sans-serif;
+     font-weight: 400;
+     
+
+}
+.Cartbutton{
+     background-color: #FFF2E0;
+     border-radius: 1.2rem;
+     margin-left: 20px;
+     border:none;
+}
+
+#home{
+     height: 90vh;
+     background-image: url('https://i.pinimg.com/736x/78/a5/21/78a5216ca5ca5df94d6965008bb8a04b.jpg');
+     color: white;
+     font-family: "Merriweather", serif;
+}
+
+
+.bookCard{
+     height:300px;
+    box-shadow: 3px 5px 12px rgba(0,0,0,0.3);   
+    transform: perspective(800px) rotateY(1deg);
+   transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+
+    
+}
+
+.bookCard:hover {
+  transform: perspective(800px) rotateY(0deg) scale(1.05); 
+  box-shadow: 6px 10px 20px rgba(0,0,0,0.4);
+  margin-bottom: 16px;
+}
+
+
+.modal-header,
+.modal-footer {
+  border: none;
+}
+
+.btn-close {
+  background-color: #C0C9EE;
+  
+}
+
+.circle{
+     width:36px;
+     height: 36px;
+     border-radius: 50%;
+}
+
+.Orderimg{
+     width: 140px;
+     height: 140px;
+     border-radius:20px;
+}
+
+#footer{
+     font-family: "Poppins", sans-serif;
+}
